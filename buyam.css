@@ -1,0 +1,38 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;font-family:Arial,sans-serif}
+body{margin:0;background:#000;color:#fff;overflow:hidden;user-select:none}
+.hide{display:none!important}
+button,input{font-size:14px;padding:9px 12px;border-radius:10px;border:1px solid #2a2f3d;background:#1b1f2a;color:#fff;outline:none}
+.btn{background:#2f6bff;border:0;font-weight:bold;cursor:pointer}
+.btn.gray{background:#262b38}
+
+/* LOBBY */
+#lobby{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 20%,#3a1a1a,#0a0a0a)}
+#lobby h1{font-size:40px;margin:0;color:#ffcc00;text-shadow:0 0 18px #ff6600;letter-spacing:3px}
+#lobby p{color:#bbb;max-width:320px;text-align:center;font-size:13px}
+#lobby input{width:100%;max-width:280px;margin:14px 0 10px;text-align:center;font-size:16px}
+#lobby .btn{width:100%;max-width:280px;height:50px;font-size:18px}
+#info{margin-top:10px;color:#777;font-size:11px}
+
+/* HUD */
+#hud{position:fixed;inset:0;z-index:50;pointer-events:none}
+#hud button,#hud #joy,#hud #menu,#hud #shop,#hud #mini{pointer-events:auto}
+#hudTop{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:6px;align-items:center}
+.pill{background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:6px 10px;font-size:12px}
+.mini{margin-left:auto;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.2);color:#fff;width:38px;height:38px;border-radius:10px;padding:0;font-size:18px}
+#missionBox{position:absolute;top:56px;left:8px;background:rgba(0,0,0,.55);border-left:3px solid #ffcc00;padding:6px 10px;border-radius:8px;font-size:12px;max-width:220px}
+#missionTitle{color:#ffcc00}
+#menu{position:absolute;top:100px;right:8px;display:flex;flex-direction:column;gap:6px;width:160px}
+#menu button{width:100%;padding:8px;font-size:12px}
+#shop,#mini{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#151923;border:1px solid #2a2f3d;border-radius:14px;padding:12px;width:88%;max-width:320px;z-index:60}
+#shopList div{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid #222;font-size:13px}
+#mini canvas{width:100%;height:auto;background:#0b0d12;border-radius:8px;margin:6px 0}
+#pad{position:absolute;inset:0}
+#joy{position:absolute;left:20px;bottom:26px;width:126px;height:126px;border-radius:50%;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);touch-action:none}
+#knob{position:absolute;left:38px;top:38px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.85)}
+#actions{position:absolute;right:18px;bottom:26px;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+#actions button{border-radius:50%;border:2px solid #fff;color:#111;font-size:20px;width:64px;height:64px;padding:0;background:rgba(255,255,255,.7)}
+#btnUse{width:54px!important;height:54px!important;font-size:18px!important}
+#chatLog{position:absolute;left:8px;top:110px;font-size:12px;color:#fff;text-shadow:0 0 4px #000}
+
+/* CANVAS */
+#game{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:1;touch-action:none}
