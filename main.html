@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Buyam GTA</title>
+<link rel="stylesheet" href="buyam.css">
+</head>
+<body>
+
+<!-- LOBBY / INPUT NAMA -->
+<div id="lobby">
+  <h1>BUYAM GTA</h1>
+  <p>Ayam pegang pistol. Tembak Buyam. Naik motor. Kabur.</p>
+  <input id="username" placeholder="Nama kamu" maxlength="14">
+  <button class="btn" onclick="startGame()">▶ MASUK KOTA</button>
+  <small id="info">Tanpa akun. Data cuma di HP ini.</small>
+</div>
+
+<!-- HUD GAME -->
+<div id="hud" class="hide">
+  <div id="hudTop">
+    <div class="pill">💵 <span id="money">0</span></div>
+    <div class="pill">🔫 <span id="gun">Pistol</span> · <span id="ammo">∞</span></div>
+    <div class="pill">❤️ <span id="hp">100</span></div>
+    <button class="mini" onclick="toggleMenu()">☰</button>
+  </div>
+
+  <div id="missionBox">
+    <b id="missionTitle">Misi</b>
+    <div id="missionText">-</div>
+  </div>
+
+  <div id="menu" class="hide">
+    <button onclick="openShop()">🛒 Toko Senjata</button>
+    <button onclick="openMinigame()">🎯 Minigame</button>
+    <button onclick="resetCity()">🔄 Reset Kota</button>
+    <button onclick="quitGame()">🚪 Keluar</button>
+  </div>
+
+  <div id="shop" class="hide">
+    <h3>🛒 Toko Senjata</h3>
+    <div id="shopList"></div>
+    <button class="btn gray" onclick="closeShop()">Tutup</button>
+  </div>
+
+  <div id="mini" class="hide">
+    <h3>🎯 Minigame: Tembak Target</h3>
+    <canvas id="minic" width="300" height="200"></canvas>
+    <div id="miniScore">Skor: 0</div>
+    <button class="btn" onclick="startMini()">Mulai</button>
+    <button class="btn gray" onclick="closeMini()">Tutup</button>
+  </div>
+
+  <div id="pad">
+    <div id="joy"><div id="knob"></div></div>
+    <div id="actions">
+      <button id="btnFire">🔫</button>
+      <button id="btnJump">⤒</button>
+      <button id="btnUse">🚗</button>
+    </div>
+  </div>
+
+  <div id="chatLog"></div>
+</div>
+
+<!-- CANVAS 3D -->
+<canvas id="game"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="buyam.js"></script>
+</body></html>
